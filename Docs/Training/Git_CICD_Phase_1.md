@@ -10,7 +10,7 @@
 
 I use this course to teach Git and CI/CD from the ground up, with a practical data-engineering-friendly project. I begin with version-control concepts and the command line, then introduce the Git features available inside Visual Studio Code. I move from a local repository to GitHub, introduce branching and pull requests, and finish by automating validation with GitHub Actions.
 
-I keep the first phase independent of paid cloud infrastructure. The core tools are Git, Visual Studio Code, GitHub Free, GitHub CLI, and GitHub Actions. A small Python project is used only as a convenient example for demonstrating tests and an automated pipeline; the Git concepts apply equally to SQL, Python, notebooks, configuration files, and Databricks projects.
+I keep the first phase independent of paid cloud infrastructure. The core tools are Git, Visual Studio Code, GitHub Free, GitHub CLI, and GitHub Actions. A small Python project is used only as a convenient example for demonstrating tests and an automated pipeline; the Git concepts apply equally to SQL, Python, notebooks, configuration files, AI/ML Models and Databricks projects.
 
 ### 1.1 Learning outcomes
 
@@ -37,8 +37,8 @@ By the end of Phase 1, you will be an expert and should be able to:
 | 1 | DevOps, Git and CI/CD fundamentals | 1 | you can explain the workflow and terminology |
 | 2 | macOS setup and CLI landscape | 1 | Git, GitHub CLI and VS Code are ready |
 | 3 | Create and understand a repository | 1 | Local and remote repositories are connected |
-| 4 | Git inside Visual Studio Code | 1 | you can stage, commit, branch, sync and resolve conflicts in the UI |
-| 5 | Git CLI fundamentals and command options | 1,2 | you can perform the same operations in the terminal |
+| 4 | Git inside Visual Studio Code | 2 | you can stage, commit, branch, sync and resolve conflicts in the UI |
+| 5 | Git CLI fundamentals and command options | 2 | you can perform the same operations in the terminal |
 | 6 | Branching, merging, pull requests and conflicts | 3,4 | A feature branch is merged through a pull request |
 | 7 | Stash, reset, revert, cherry-pick, tags and recovery | 5,6 | you can manage interrupted work and recover safely |
 | 8 | Three-repository environment model and repository rules | 7 | `dev`, `sit` and `prod` repositories are configured |
